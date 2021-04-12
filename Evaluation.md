@@ -1,3 +1,7 @@
+- https://github.com/microsoft/ProDA
+- https://github.com/layumi/Seg-Uncertainty
+- https://github.com/wasidennis/AdaptSegNet
+
 ## DeepLab v3 plus + resnet50 (backbone)
 
 ```sh
@@ -11,32 +15,8 @@ python -u tools/eval.py --config-file configs/cityscapes_deeplabv3_plus_resnet.y
 2021-04-06 19:49:48,394 Segmentron INFO: End validation pixAcc: 95.826, mIoU: 74.979
 ```
 
-<details><summary>Details</summary>
+<details><summary>Cityscapes dataset</summary>
 <p>
-
-
-```sh
-DATASET:
-    NAME: "cityscape"
-    MEAN: [0.485, 0.456, 0.406]
-    STD: [0.229, 0.224, 0.225]
-TRAIN:
-    EPOCHS: 400
-    BATCH_SIZE: 4
-    CROP_SIZE: 769
-TEST:
-    BATCH_SIZE: 4
-    CROP_SIZE: (1025, 2049)
-#    TEST_MODEL_PATH: trained_models/deeplabv3_plus_resnet101_segmentron.pth
-
-SOLVER:
-    LR: 0.02
-
-MODEL:
-    MODEL_NAME: "DeepLabV3_Plus"
-     # BACKBONE: "resnet101"
-    BACKBONE: "resnet50"
-```
 
 ```sh
 2021-04-06 19:49:48,394 Segmentron INFO: Eval use time: 88.031 second
@@ -83,6 +63,16 @@ MODEL:
 +------------+---------------+----------+
 |     18     |    bicycle    | 0.765518 |
 +------------+---------------+----------+
+```
+
+</p>
+</details>
+
+<details><summary>GTA dataset</summary>
+<p>
+
+```sh
+
 ```
 
 </p>
