@@ -147,6 +147,7 @@ weight_decay: 0.0005
 ### iou
 
 ```sh
+# --restore-from ./snapshots/GTA_TO_CITY_CO/GTA5_204000.pth
 ===>road:	82.42
 ===>sidewalk:	2.32
 ===>building:	74.17
