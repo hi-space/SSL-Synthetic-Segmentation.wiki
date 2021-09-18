@@ -147,5 +147,24 @@ weight_decay: 0.0005
 ### iou
 
 ```sh
-
+===>road:	82.42
+===>sidewalk:	2.32
+===>building:	74.17
+===>wall:	7.1
+===>fence:	0.89
+===>pole:	22.48
+===>light:	1.04
+===>sign:	1.41
+===>vegetation:	84.74
+===>terrain:	22.89
+===>sky:	75.19
+===>person:	23.59
+===>rider:	0.0
+===>car:	81.18
+===>truck:	10.41
+===>bus:	2.81
+===>train:	0.0
+===>motocycle:	0.0
+===>bicycle:	0.0
+===> mIoU: 25.93
 ```
