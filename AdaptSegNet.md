@@ -1,3 +1,28 @@
+# Paper
+
+```sh
+===>road:	86.46
+===>sidewalk:	35.96
+===>building:	79.92
+===>wall:	23.41
+===>fence:	23.27
+===>pole:	23.87
+===>light:	35.24
+===>sign:	14.77
+===>vegetation:	83.35
+===>terrain:	33.25
+===>sky:	75.62
+===>person:	58.49
+===>rider:	27.55
+===>car:	73.65
+===>truck:	32.48
+===>bus:	35.42
+===>train:	3.85
+===>motocycle:	30.05
+===>bicycle:	28.11
+===> mIoU: 42.35
+```
+
 # MyTrain 
 
 ```sh
