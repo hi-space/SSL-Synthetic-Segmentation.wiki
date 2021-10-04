@@ -1,29 +1,4 @@
----
-title: 💡 Paper 실험
-tags: paper 💡 🔥
----
-
-Paper ideas
-
-<!--more-->
-
-### Idea 
-
-label 정보들이 있으니까 이 정보들을 이용하는 건 어떨까? previous knowledge와 함께 학습하는 거. 
-Contrastive learning 을 도입하는거지. 한 이미지 당 class 분포를 보고 비슷한 이미지들을 뽑아내고, 전혀 다른 class 가 있는 이미지들끼리는 비슷하지 않다고 알려주는거.
-
-> 도메인 이동은 일반적으로 조명 변경과 같은 이미징 프로세스에 의해 발생하므로 [26] 사전 지식을 적응 프로세스에 통합하면 성능이 향상될 수 있습니다. 적대적 방법의 경우 낮은 수준의 모양, 중간 수준의 기능 및 높은 수준의 의미와 같은 적응에서 공동으로 다중 수준 제약을 부과하면 원본 데이터의 구조와 속성을 더 잘 보존할 수 있으므로 더 나은 성능을 발휘할 수 있습니다. 대상 도메인에서 성능을 테스트하는 대신 적응의 품질을 평가하기 위해 효과적이고 직접적인 메트릭을 설계하면 GAN의 교육 프로세스를 가속화할 수 있습니다.
-
-Semantic segmentation은 image classification / detection 에 비해 구조가 중요함
-
-
----
-
-
-
-## Eval
-
-### cityspcaes 데이터셋으로 학습된 deeplab v3+ (backbone: resnet101) 로 cityscapes 데이터셋에 대해 test
+# cityspcaes 데이터셋으로 학습된 deeplab v3+ (backbone: resnet101) 로 cityscapes 데이터셋에 대해 test
 
 ```sh
 python -u ./tools/eval.py \
@@ -78,7 +53,7 @@ python -u ./tools/eval.py \
 +------------+---------------+----------+
 ```
 
-## AdaptSegNet
+# AdaptSegNet
 
 ### multi_640x360_lsgan_b2 
 
@@ -143,7 +118,7 @@ python -u ./tools/eval.py \
 ![](/assets/images/21-09-19-paper-ideas-2021-09-25-02-12-27.png)
 ![](/assets/images/21-09-19-paper-ideas-2021-09-25-02-12-57.png)
 
-## Seg-Uncertanity
+# Seg-Uncertanity
 
 ![](/assets/images/21-09-19-paper-ideas-2021-09-25-02-15-00.png)
 ![](/assets/images/21-09-19-paper-ideas-2021-09-25-02-15-40.png)
@@ -267,7 +242,7 @@ python -u ./tools/eval.py \
 ===> mIoU: 44.42
 ```
 
-# Augmentation
+## Augmentation
 
 ## aagc_640x360_b2_multiaug
 
@@ -300,10 +275,9 @@ python -u ./tools/eval.py \
 ===> mIoU: 42.11
 ```
 
+## Student (Pseudo Labeling한 데이터셋 추가)
 
-# Student (Pseudo Labeling한 데이터셋 추가)
-
-## aagc_640x360_b2_student
+### aagc_640x360_b2_student
 
 - epoch: 20000
 - crop_size: 640x360
@@ -333,7 +307,7 @@ python -u ./tools/eval.py \
 ===> mIoU: 46.42
 ```
 
-## aagc_640x360_b2_student_autoaug
+### aagc_640x360_b2_student_autoaug
 
 - epoch: 25000
 - crop_size: 640x360
@@ -364,9 +338,9 @@ python -u ./tools/eval.py \
 ===> mIoU: 45.16
 ```
 
-# Target 데이터 수를 줄여가며 테스트
+## Target 데이터 수를 줄여가며 테스트
 
-## gc_640x360_b2_d1000
+### gc_640x360_b2_d1000
 
 - epoch: 10000
 - crop_size: 640x360
@@ -397,7 +371,7 @@ python -u ./tools/eval.py \
 ===> mIoU: 34.18
 ```
 
-## aagc_640x360_b2_d1000
+### aagc_640x360_b2_d1000
 
 - epoch: 20000
 - crop_size: 640x360
@@ -428,7 +402,7 @@ python -u ./tools/eval.py \
 ===> mIoU: 41.16 
 ```
 
-## aagc_640x360_b2_d500
+### aagc_640x360_b2_d500
 
 - epoch: 20000
 - crop_size: 640x360
@@ -459,9 +433,9 @@ python -u ./tools/eval.py \
 ===> mIoU: 45.14
 ```
 
-# Segmentation 모델만 데이터셋 줄여가며 테스트
+## Segmentation 모델만 데이터셋 줄여가며 테스트
 
-## cityscapes_seg 
+### cityscapes_seg 
 
 - epoch: 20000
 - crop_size: 640x360
@@ -491,7 +465,7 @@ python -u ./tools/eval.py \
 ===> mIoU: 69.12
 ```
 
-## cityscapes_seg_d500
+### cityscapes_seg_d500
 
 - epoch: 20000
 - crop_size: 640x360
